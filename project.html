@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Portofolio | My Project - Cinderella Dream</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Quicksand:wght@400;700&family=Playfair+Display:ital,wght@0,600;1,400&display=swap');
+
+        body {
+            font-family: 'Quicksand', sans-serif;
+            /* Background Biru Pastel Cinderella */
+            background-color: #e3f2fd;
+            background-image: url('https://www.transparenttextures.com/patterns/soft-wallpaper.png');
+            color: #000000; /* Tulisan Hitam */
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        header {
+            /* Header Abu-abu Soft */
+            background-color: #f5f5f5;
+            background-image: repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(0,0,0,0.01) 10px, rgba(0,0,0,0.01) 20px);
+            color: #000000;
+            text-align: center;
+            padding: 60px 20px;
+            border-bottom: 3px solid #b3e5fc;
+            position: relative;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        header h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3em;
+            margin: 0;
+            text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8);
+        }
+
+        header p {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            letter-spacing: 2px;
+            font-size: 0.9em;
+            margin-top: 10px;
+        }
+
+        nav {
+            background-color: #ffffff;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        nav a {
+            color: #000000;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 0.8em;
+            letter-spacing: 1.5px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #90caf9;
+            transform: translateY(-2px);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 40px auto;
+            /* Background Kotak */
+            background-color: #f5f5f5;
+            background-image: repeating-linear-gradient(-45deg, transparent, transparent 15px, rgba(255, 255, 255, 0.6) 15px, rgba(255, 255, 255, 0.6) 30px);
+            padding: 40px;
+            border-radius: 30px;
+            border: 2px solid #ffffff;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.03);
+        }
+
+        .container h2 {
+            color: #000000;
+            font-family: 'Playfair Display', serif;
+            text-align: center;
+            border-bottom: 2px solid #b3e5fc;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            display: block;
+            width: fit-content;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .container p {
+            text-align: center;
+            line-height: 1.8;
+            font-weight: 600;
+        }
+
+        /* GRID PROJECT */
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .project-card {
+            background-color: #ffffff;
+            border-radius: 20px;
+            overflow: hidden;
+            text-align: center;
+            transition: 0.4s;
+            border: 2px solid #ffffff;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .project-card:hover {
+            transform: translateY(-10px);
+            border-color: #b3e5fc;
+            box-shadow: 0 10px 25px rgba(144, 202, 249, 0.3);
+        }
+
+        .project-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-bottom: 2px solid #f5f5f5;
+        }
+
+        .project-card a {
+            display: block;
+            padding: 20px;
+            text-decoration: none;
+            font-weight: 700;
+            color: #000000;
+            font-size: 0.9em;
+            transition: 0.3s;
+        }
+
+        .project-card a:hover {
+            background-color: #e3f2fd;
+            color: #90caf9;
+        }
+
+        footer {
+            background-color: #f5f5f5;
+            color: #000000;
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+            border-top: 2px solid #ffffff;
+            font-weight: bold;
+            font-size: 0.8em;
+        }
+
+        /* ✨ EMOJI JATUH */
+        .dream-fall {
+            position: fixed;
+            top: -50px;
+            font-size: 22px;
+            z-index: 9999;
+            pointer-events: none;
+            animation: fall linear infinite;
+        }
+
+        @keyframes fall {
+            to { transform: translateY(110vh) rotate(360deg); }
+        }
+
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.2em; }
+            .container { width: 92%; padding: 25px; }
+        }
+    </style>
+</head>
+
+<body>
+
+<script>
+const items = ["👡", "✨", "⭐", "🦋", "❄️"];
+for (let i = 0; i < 12; i++) {
+    let item = document.createElement("div");
+    item.className = "dream-fall";
+    item.innerHTML = items[Math.floor(Math.random() * items.length)];
+    item.style.left = Math.random() * 100 + "vw";
+    item.style.animationDuration = (5 + Math.random() * 5) + "s";
+    item.style.opacity = "0.4";
+    document.body.appendChild(item);
+}
+</script>
+
+<header>
+    <h1>PORTOFOLIO AISYAHANUN ZHAFIRA E.</h1>
+    <p>A dream is a wish your heart makes — My Creative Journey</p>
+</header>
+
+<nav>
+    <a href="index.html">Beranda</a>
+    <a href="profil.html">Profil</a>
+    <a href="video.html">Video</a>
+    <a href="project.html">My Project</a>
+</nav>
+
+<div class="container">
+
+    <h2>My Project</h2>
+    <p>
+        <i>
+        Halaman ini menampilkan kumpulan proyek yang pernah saya buat selama proses pembelajaran.
+        Klik judul proyek di bawah ini untuk melihat detail hasil karya saya.
+        </i>
+    </p>
+
+    <div class="project-grid">
+
+        <div class="project-card">
+            <img src="project1.jpg" alt="Video Argumentasi">
+            <a href="video.html">
+                Video Argumentasi
+            </a>
+        </div>
+
+        <div class="project-card">
+            <img src="project2.jpg" alt="Website Portofolio">
+            <a href="index.html">
+                Website Portofolio
+            </a>
+        </div>
+
+        <div class="project-card">
+            <img src="https://i.pinimg.com/1200x/66/79/61/667961103e7365cd58cf0ecfd66f747e.jpg" alt="Game Edukasi">
+            <a href="https://scratch.mit.edu/projects/1265210671/fullscreen/" target="_blank">
+                Game Edukasi (Scratch)
+            </a>
+        </div>
+
+        <div class="project-card">
+            <img src="project4.jpg" alt="Proyek Lain

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Portofolio | Beranda - Cinderella Dream</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Quicksand:wght@400;700&family=Playfair+Display:ital,wght@0,600;1,400&display=swap');
+
+        body {
+            font-family: 'Quicksand', sans-serif;
+            /* Background Biru Pastel Cinderella */
+            background-color: #e3f2fd;
+            background-image: url('https://www.transparenttextures.com/patterns/soft-wallpaper.png');
+            color: #000000; /* GANTI: Tulisan jadi Hitam */
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        header {
+            /* Header Abu-abu Soft dengan Strip Miring */
+            background-color: #f5f5f5;
+            background-image: repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(0,0,0,0.01) 10px, rgba(0,0,0,0.01) 20px);
+            color: #000000; /* GANTI: Teks Header Hitam */
+            text-align: center;
+            padding: 60px 20px;
+            border-bottom: 3px solid #b3e5fc;
+            position: relative;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        header h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3em;
+            margin: 0;
+            text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8);
+        }
+
+        header p {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            letter-spacing: 2px;
+            font-size: 0.9em;
+            margin-top: 10px;
+        }
+
+        nav {
+            background-color: #ffffff;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        nav a {
+            color: #000000; /* GANTI: Nav Hitam */
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 0.8em;
+            letter-spacing: 1.5px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #90caf9;
+            transform: translateY(-2px);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 40px auto;
+            /* Background Kotak: Abu-abu Soft dengan Strip Miring */
+            background-color: #f5f5f5;
+            background-image: repeating-linear-gradient(-45deg, transparent, transparent 15px, rgba(255, 255, 255, 0.6) 15px, rgba(255, 255, 255, 0.6) 30px);
+            padding: 40px;
+            border-radius: 30px;
+            border: 2px solid #ffffff;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.03);
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 30px;
+        }
+
+        .content-text h2 {
+            color: #000000; /* GANTI: Judul Hitam */
+            font-family: 'Playfair Display', serif;
+            border-bottom: 1px solid #ffffff;
+            padding-bottom: 10px;
+            margin-top: 30px;
+        }
+
+        .content-text p {
+            text-align: justify;
+            line-height: 1.8;
+            color: #000000; /* GANTI: Isi Teks Hitam */
+            font-weight: 600;
+        }
+
+        /* GALLERY KANAN */
+        .content-gallery {
+            display: grid;
+            grid-template-columns: 1fr;
+            grid-template-rows: repeat(3, 250px);
+            gap: 15px;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        .content-gallery img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 15px;
+            border: 3px solid #ffffff;
+            transition: 0.4s;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .content-gallery img:hover {
+            transform: scale(1.03);
+            border-color: #b3e5fc;
+        }
+
+        footer {
+            background-color: #f5f5f5;
+            color: #000000; /* GANTI: Footer Hitam */
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+            border-top: 2px solid #ffffff;
+            font-weight: bold;
+            font-size: 0.8em;
+        }
+
+        /* ✨ EMOJI JATUH */
+        .dream-fall {
+            position: fixed;
+            top: -50px;
+            font-size: 22px;
+            z-index: 9999;
+            pointer-events: none;
+            animation: fall linear infinite;
+        }
+
+        @keyframes fall {
+            to { transform: translateY(110vh) rotate(360deg); }
+        }
+
+        @media (max-width: 768px) {
+            .content-grid { grid-template-columns: 1fr; }
+            header h1 { font-size: 2.2em; }
+        }
+    </style>
+</head>
+
+<body>
+
+<script>
+const items = ["👡", "✨", "⭐", "🦋", "❄️"];
+for (let i = 0; i < 12; i++) {
+    let item = document.createElement("div");
+    item.className = "dream-fall";
+    item.innerHTML = items[Math.floor(Math.random() * items.length)];
+    item.style.left = Math.random() * 100 + "vw";
+    item.style.animationDuration = (5 + Math.random() * 5) + "s";
+    item.style.opacity = "0.4";
+    document.body.appendChild(item);
+}
+</script>
+
+<header>
+    <h1>PORTOFOLIO AISYAHANUN ZHAFIRA E</h1>
+    <p>A dream is a wish your heart makes — Karya Nyata dari Proses Belajar</p>
+</header>
+
+<nav>
+    <a href="index.html">Beranda</a>
+    <a href="profil.html">Profil</a>
+    <a href="video.html">Video</a>
+    <a href="project.html">My Project</a>
+</nav>
+
+<div class="container">
+    <div class="content-grid">
+        <div class="content-text">
+            <h2>Selamat Datang di Website Portofolio</h2>
+            <p>
+                Website ini merupakan media pendukung untuk menampilkan hasil
+                Ujian Praktik Terintegrasi. Konten utama pada website ini adalah
+                video broadcasting pembelajaran yang berisi penyampaian teks
+                argumentasi secara lisan.
+            </p>
+
+            <h2>Tentang Website Ini</h2>
+            <p>
+                Website ini merupakan website portofolio digital yang berisi
+                hasil karya dan pembelajaran saya selama mengikuti Ujian Praktik
+                Terintegrasi.
+            </p>
+
+            <h2>Tujuan Pembuatan Website</h2>
+            <p>
+                Tujuan pembuatan website ini adalah untuk menampilkan karya
+                yang telah saya buat serta melatih kemampuan saya dalam
+                membuat website sederhana menggunakan HTML.
+            </p>
+
+            <h2>Topik Argumentasi dan Alasan Pemilihan</h2>
+            <p>
+                <i>
+                Saya mengangkat topik tentang pentingnya internship curriculum di bidang desain, khususnya pengalaman saya di Designing Queen Nara. Saya memilih topik ini karena menurut saya, pembelajaran tidak hanya didapat dari teori di kelas, tetapi juga dari pengalaman langsung di dunia kerja. Melalui internship, saya bisa memahami bagaimana proses desain yang sesungguhnya, mulai dari ide, revisi, hingga hasil akhir yang sesuai dengan kebutuhan klien. Selain itu, bidang desain juga merupakan minat saya, sehingga topik ini terasa relevan dan bermakna untuk dibahas.
+                </i>
+            </p>
+
+            <h2>Harapan dari Video</h2>
+            <p>
+                <i>
+                Harapan saya setelah penonton melihat video ini adalah mereka bisa memahami bahwa pengalaman praktik seperti internship sangat penting untuk mengembangkan keterampilan dan kepercayaan diri. Saya juga berharap teman-teman bisa lebih berani mencoba hal baru, terutama di bidang yang mereka minati. Selain itu, saya ingin menunjukkan bahwa belajar tidak selalu harus di dalam kelas, tetapi bisa dilakukan di mana saja, termasuk di dunia kerja nyata.
+                </i>
+            </p>
+
+            <h2>Refleksi, Kesan, dan Pesan</h2>
+            <p>
+                <i>
+                Melalui ujian praktik ini dan selama belajar di kelas IX, saya belajar banyak hal, tidak hanya tentang pelajaran akademik tetapi juga tentang tanggung jawab, kerja sama, dan manajemen waktu. Pengalaman internship di Designing Queen Nara juga memberikan saya wawasan baru tentang dunia desain yang sesungguhnya. Kesan saya selama belajar di SMPIT Al Haraki sangat menyenangkan karena saya mendapatkan banyak pengalaman berharga, guru-guru yang mendukung, serta teman-teman yang saling membantu.
+                </i>
+            </p>
+        </div>
+
+        <div class="content-gallery">
+            <img src="unch.jpg" alt="Gallery 1">
+            <img src="unch 2.jpg" alt="Gallery 2">
+            <img src="unch 3.jpg" alt="Gallery 3">
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>Ujian Praktik Terintegrasi | SMPIT Al Haraki | Aisyahanun Zhafira E @2026</p>
+</footer>
+
+</body>
+</html>

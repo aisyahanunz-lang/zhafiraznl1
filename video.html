@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Portofolio | Video - Cinderella Dream</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Quicksand:wght@400;700&family=Playfair+Display:ital,wght@0,600;1,400&display=swap');
+
+        body {
+            font-family: 'Quicksand', sans-serif;
+            /* Background Biru Pastel Cinderella */
+            background-color: #e3f2fd;
+            background-image: url('https://www.transparenttextures.com/patterns/soft-wallpaper.png');
+            color: #000000; /* Tulisan Hitam */
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        header {
+            /* Header Abu-abu Soft */
+            background-color: #f5f5f5;
+            background-image: repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(0,0,0,0.01) 10px, rgba(0,0,0,0.01) 20px);
+            color: #000000; /* Teks Header Hitam */
+            text-align: center;
+            padding: 60px 20px;
+            border-bottom: 3px solid #b3e5fc;
+            position: relative;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        header h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3em;
+            margin: 0;
+            text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8);
+        }
+
+        header p {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            letter-spacing: 2px;
+            font-size: 0.9em;
+            margin-top: 10px;
+        }
+
+        nav {
+            background-color: #ffffff;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        nav a {
+            color: #000000; /* Nav Hitam */
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 0.8em;
+            letter-spacing: 1.5px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #90caf9;
+            transform: translateY(-2px);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 900px;
+            margin: 40px auto;
+            /* Background Kotak Tulisan */
+            background-color: #f5f5f5;
+            background-image: repeating-linear-gradient(-45deg, transparent, transparent 15px, rgba(255, 255, 255, 0.6) 15px, rgba(255, 255, 255, 0.6) 30px);
+            padding: 40px;
+            border-radius: 30px;
+            border: 2px solid #ffffff;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.03);
+        }
+
+        .content-text h2 {
+            color: #000000; /* Judul Hitam */
+            font-family: 'Playfair Display', serif;
+            border-bottom: 2px solid #b3e5fc;
+            padding-bottom: 10px;
+            margin-top: 30px;
+            display: inline-block;
+        }
+
+        .content-text p {
+            text-align: justify;
+            line-height: 1.8;
+            color: #000000; /* Isi Teks Hitam */
+            font-weight: 600;
+        }
+
+        .video-box {
+            margin-top: 50px;
+            text-align: center;
+            padding: 20px;
+            background: #ffffff;
+            border: 2px solid #b3e5fc;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .video-box h2 {
+            font-family: 'Playfair Display', serif;
+            color: #000000;
+            margin-bottom: 20px;
+        }
+
+        .video-box iframe {
+            width: 100%;
+            max-width: 800px;
+            height: 450px;
+            border: 5px solid #f5f5f5;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            background-color: #f5f5f5;
+            color: #000000; /* Footer Hitam */
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+            border-top: 2px solid #ffffff;
+            font-weight: bold;
+            font-size: 0.8em;
+        }
+
+        /* ✨ EMOJI JATUH */
+        .dream-fall {
+            position: fixed;
+            top: -50px;
+            font-size: 22px;
+            z-index: 9999;
+            pointer-events: none;
+            animation: fall linear infinite;
+        }
+
+        @keyframes fall {
+            to { transform: translateY(110vh) rotate(360deg); }
+        }
+
+        @media (max-width: 768px) {
+            .container { width: 92%; padding: 25px; }
+            .video-box iframe { height: 250px; }
+            header h1 { font-size: 2.2em; }
+        }
+    </style>
+</head>
+
+<body>
+
+<script>
+const items = ["👡", "✨", "⭐", "🦋", "❄️"];
+for (let i = 0; i < 12; i++) {
+    let item = document.createElement("div");
+    item.className = "dream-fall";
+    item.innerHTML = items[Math.floor(Math.random() * items.length)];
+    item.style.left = Math.random() * 100 + "vw";
+    item.style.animationDuration = (5 + Math.random() * 5) + "s";
+    item.style.opacity = "0.4";
+    document.body.appendChild(item);
+}
+</script>
+
+<header>
+    <h1>PORTOFOLIO AISYAHANUN ZHAFIRA E.</h1>
+    <p>A dream is a wish your heart makes — Dokumentasi Video Pembelajaran</p>
+</header>
+
+<nav>
+    <a href="index.html">Beranda</a>
+    <a href="profil.html">Profil</a>
+    <a href="video.html">Video</a>
+    <a href="project.html">My Project</a>
+</nav>
+
+<div class="container">
+
+    <div class="content-text">
+
+        <h2>Video Argumentasi</h2>
+        <p>
+            Video argumentasi yang saya buat membahas tentang pentingnya internship curriculum di bidang desain, khususnya pengalaman saya di Designing Queen Nara. Dalam video tersebut, saya menjelaskan bagaimana kegiatan internship dapat membantu siswa memahami dunia kerja secara langsung, meningkatkan keterampilan desain, serta melatih tanggung jawab dan kreativitas.
+        </p>
+
+        <h2>Topik yang Diangkat</h2>
+        <p>
+            Topik yang saya pilih adalah pentingnya internship curriculum di bidang desain.
+        </p>
+
+        <h2>Alasan Memilih Topik</h2>
+        <p>
+            Saya memilih topik ini karena saya memiliki minat di bidang desain dan ingin mengembangkan kemampuan saya lebih jauh melalui pengalaman langsung. Selain itu, saya juga ingin menunjukkan bahwa internship merupakan cara yang efektif untuk belajar karena kita bisa mendapatkan pengalaman nyata, bukan hanya teori di kelas.
+        </p>
+
+        <h2>Pesan dan Harapan</h2>
+        <p>
+            Pesan yang ingin saya sampaikan adalah pentingnya memanfaatkan kesempatan belajar di luar kelas, seperti internship, untuk mengembangkan potensi diri. Harapan saya, semoga penonton bisa lebih termotivasi untuk mencoba hal baru dan tidak takut untuk belajar dari pengalaman langsung di dunia kerja.
+        </p>
+
+    </div>
+
+    <div class="video-box">
+        <h2>Video Karya Saya</h2>
+        <p style="color: #666; font-style: italic; font-size: 0.85em;">(Klik tombol putar untuk menyaksikan video)</p>
+
+        <iframe 
+            src="https://www.youtube.com/embed/VIDEO_ID" 
+            frameborder="0" 
+            allowfullscreen>
+        </iframe>
+    </div>
+
+</div>
+
+<footer>
+    <p>Ujian Praktik Terintegrasi | SMPIT Al Haraki | Aisyahanun Zhafira E @2026</p>
+</footer>
+
+</body>
+</html>

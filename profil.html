@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Portofolio | Profil - Cinderella Dream</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Quicksand:wght@400;700&family=Playfair+Display:ital,wght@0,600;1,400&display=swap');
+
+        body {
+            font-family: 'Quicksand', sans-serif;
+            /* Background Biru Pastel Cinderella */
+            background-color: #e3f2fd;
+            background-image: url('https://www.transparenttextures.com/patterns/soft-wallpaper.png');
+            color: #000000; /* GANTI: Tulisan utama jadi Hitam */
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        header {
+            /* Header Abu-abu Soft */
+            background-color: #f5f5f5;
+            background-image: repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(0,0,0,0.01) 10px, rgba(0,0,0,0.01) 20px);
+            color: #000000; /* GANTI: Teks Header Hitam */
+            text-align: center;
+            padding: 70px 20px;
+            border-bottom: 3px solid #b3e5fc;
+            position: relative;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        header::before { content: "🏰"; position: absolute; left: 10%; top: 50%; transform: translateY(-50%); font-size: 45px; opacity: 0.7; }
+        header::after { content: "✨"; position: absolute; right: 10%; top: 50%; transform: translateY(-50%); font-size: 45px; opacity: 0.7; }
+
+        header h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3.5em;
+            margin: 0;
+            text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8);
+        }
+
+        header p {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            letter-spacing: 2px;
+            font-size: 0.9em;
+        }
+
+        nav {
+            background-color: #ffffff;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        nav a {
+            color: #000000; /* GANTI: Nav Hitam */
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 0.8em;
+            letter-spacing: 1.5px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #90caf9;
+            transform: translateY(-2px);
+        }
+
+        .container {
+            width: 85%;
+            max-width: 850px;
+            margin: 50px auto;
+            background-color: #f5f5f5;
+            background-image: repeating-linear-gradient(-45deg, transparent, transparent 15px, rgba(255, 255, 255, 0.6) 15px, rgba(255, 255, 255, 0.6) 30px);
+            padding: 50px;
+            border-radius: 40px;
+            border: 2px solid #ffffff; 
+            box-shadow: 0 10px 40px rgba(0,0,0,0.03);
+            position: relative;
+        }
+
+        .profile-photo {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .profile-photo img {
+            width: 210px;
+            height: 290px;
+            object-fit: cover;
+            border-radius: 110px;
+            border: 5px solid #ffffff;
+            box-shadow: 0 8px 25px rgba(144, 202, 249, 0.2);
+        }
+
+        .content-text h2 {
+            color: #000000; /* GANTI: Judul Hitam */
+            font-family: 'Playfair Display', serif;
+            border-bottom: 2px solid #b3e5fc;
+            padding-bottom: 5px;
+            margin-top: 40px;
+            display: inline-block;
+        }
+
+        .content-text p {
+            text-align: justify;
+            line-height: 1.9;
+            color: #000000; /* GANTI: Paragraf Hitam */
+            font-weight: 600;
+            font-size: 1.05em;
+        }
+
+        footer {
+            background-color: #f5f5f5;
+            color: #000000; /* GANTI: Footer Hitam */
+            text-align: center;
+            padding: 35px;
+            margin-top: 60px;
+            border-top: 2px solid #ffffff;
+            font-size: 0.85em;
+            font-weight: bold;
+        }
+
+        .dream-fall {
+            position: fixed;
+            top: -50px;
+            font-size: 22px;
+            z-index: 9999;
+            pointer-events: none;
+            animation: fall linear infinite;
+        }
+
+        @keyframes fall {
+            to { transform: translateY(110vh) rotate(360deg); }
+        }
+    </style>
+</head>
+
+<body>
+
+<script>
+const items = ["👡", "✨", "⭐", "🦋", "❄️"];
+for (let i = 0; i < 15; i++) {
+    let item = document.createElement("div");
+    item.className = "dream-fall";
+    item.innerHTML = items[Math.floor(Math.random() * items.length)];
+    item.style.left = Math.random() * 100 + "vw";
+    item.style.animationDuration = (5 + Math.random() * 5) + "s";
+    item.style.opacity = "0.5";
+    document.body.appendChild(item);
+}
+</script>
+
+<header>
+    <h1>Aisyahanun Zhafira E.</h1>
+    <p>A dream is a wish your heart makes</p>
+</header>
+
+<nav>
+    <a href="index.html">Beranda</a>
+    <a href="profil.html">Profil</a>
+    <a href="video.html">Video</a>
+    <a href="project.html">My Project</a>
+</nav>
+
+<div class="container">
+
+    <div class="profile-photo">
+        <img src="zhafira cantik.png" alt="Zhafira Profile">
+        <p style="color: #000000; font-weight: 700; margin-top: 20px; font-style: italic; letter-spacing: 1px;"></p>
+    </div>
+
+    <div class="content-text">
+
+        <h2>🦋 Profil Singkat</h2>
+        <p> Hai semuanya perkenalkan nama aku Aisyahanun Zhafira E. atau akrab disapa zhafira, saat ini aku kelas 9 dan bersekolah di SMPIT Al Haraki </p>
+
+        <h2>🦋 Tentang Saya</h2>
+        <p> Aku adalah anak pertama dari tiga bersaudara. Sebagai anak sulung, aku terbiasa bertanggung jawab dan menjadi contoh bagi adik-adikku. Pengalaman ini membuatku belajar untuk lebih mandiri, sabar, dan peduli terhadap keluarga. </p>
+
+        <h2>🦋 Minat dan Bakat</h2>
+        <p> Minat dan bakat saya meliputi berbagai hal yang membantu saya berkembang secara pribadi. Saya suka berkuda karena memberi saya rasa kebebasan dan melatih keberanian. Selain itu, saya juga senang memasak, yang memungkinkan saya berkreasi dan mencoba hal-hal baru. Saya gemar membaca buku untuk menambah wawasan dan pengetahuan, serta mendengarkan musik sebagai cara untuk bersantai dan menikmati waktu luang. </p>
+        <p> Minat, hobi, dan kemampuan saya meliputi beberapa hal yang saya sukai dan sering saya lakukan. Saya memiliki minat dalam berkuda karena dapat melatih keberanian dan keseimbangan. Hobi saya adalah memasak, membaca buku, dan mendengarkan musik. Dari kegiatan tersebut, saya juga memiliki kemampuan dalam mengolah makanan sederhana, memahami berbagai informasi dari bacaan, serta menikmati dan mengenali berbagai jenis musik. </p>
+
+        <h2>🦋 Cita-cita dan Harapan</h2>
+        <p>
+            <i>(Aku memiliki cita cita yang sudah cukup lama aku impikan yaitu menjadi Dokter Spesialis Anak, dan harapan nya aku bisa mewujudkan cita cita itu dengan hasil perjuangan yang keras dengan itu kita juga bisa mendapatkan hasil sesuai dengan apa yang telah kita harapkan)</i>
+        </p>
+
+        <h2>🦋 Kesan dan Pesan Selama Kelas IX</h2>
+        <p> Kesan dan pesan saya selama Kelas IX sangat berkesan dan penuh pengalaman. Saya merasa senang karena mendapatkan banyak ilmu baru, teman-teman yang baik, serta guru-guru yang sabar dalam membimbing. Banyak momen yang tidak akan saya lupakan, baik saat belajar di kelas maupun saat bercanda bersama teman. </p>
+        <p> Pesan saya, semoga ke depannya sekolah ini semakin maju dan terus memberikan pendidikan yang terbaik. Untuk adik kelas, tetap semangat belajar dan manfaatkan waktu sebaik mungkin. Untuk teman-teman, semoga kita semua bisa meraih cita-cita dan tetap menjaga persahabatan. </p>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>Ujian Praktik Terintegrasi | SMPIT Al Haraki | Aisyahanun Zhafira E @2026</p>
+</footer>
+
+</body>
+</html>
